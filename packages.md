@@ -11,7 +11,7 @@ Here we catalogue independent, actively maintained Python packages published on 
   <div class="container-xxl">
     <div class="mb-4">
         <h1 class="pb-4 text-center">Ecosystem</h1>
-        <select class="form-select mx-auto" style="max-width: 300px;"  id="domainFilter" onchange="filterCards(this.value)">
+        <select class="form-select mx-auto" style="max-width: 300px;" id="domainFilter" onchange="filterCards(this.value)">
             <option value="all">All Domains</option>
             {%- for d in site.data.domain -%}
             <option value="{{ d.domain }}">{{ d.domain }}</option>
