@@ -17,12 +17,13 @@ The recommended way to install QuTiP is with conda or pip, see the
 
 ## Latest releases
 
-### Version 5.3.1 - 4 August 2026
+### Version 5.4.0 - 15 December 2026
 
- - <a onclick="javascript:_gaq.push(['_trackEvent','download','qutip','qutip-5.3.1.tar.gz']); void(0);"
-      href="https://github.com/qutip/qutip/archive/v5.3.1.tar.gz">v5.3.1.tar.gz</a>
- - <a onclick="javascript:_gaq.push(['_trackEvent','download','qutip','qutip-5.3.1.zip']); void(0);"
-      href="https://github.com/qutip/qutip/archive/v5.3.1.zip">v5.3.1.zip</a>
+ - <a onclick="javascript:_gaq.push(['_trackEvent','download','qutip','qutip-5.4.0.tar.gz']); void(0);"
+      href="https://github.com/qutip/qutip/archive/v5.4.0.tar.gz">v5.4.0.tar.gz</a>
+ - <a onclick="javascript:_gaq.push(['_trackEvent','download','qutip','qutip-5.4.0.zip']); void(0);"
+      href="https://github.com/qutip/qutip/archive/v5.4.0.zip">v5.4.0.zip</a>
+
 
 ### Version 4.7.6 - 5 April 2024
 
@@ -33,6 +34,13 @@ The recommended way to install QuTiP is with conda or pip, see the
 
 
 ## Recent minor releases
+
+### Version 5.3.1 - 4 August 2026
+
+ - <a onclick="javascript:_gaq.push(['_trackEvent','download','qutip','qutip-5.3.1.tar.gz']); void(0);"
+      href="https://github.com/qutip/qutip/archive/v5.3.1.tar.gz">v5.3.1.tar.gz</a>
+ - <a onclick="javascript:_gaq.push(['_trackEvent','download','qutip','qutip-5.3.1.zip']); void(0);"
+      href="https://github.com/qutip/qutip/archive/v5.3.1.zip">v5.3.1.zip</a>
 
 ### Version 5.3.0 - 22 May 2026
 
